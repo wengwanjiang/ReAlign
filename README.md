@@ -27,6 +27,7 @@
 This repository offers the official code for this paper. If you have any questions, feel free to contact Wanjiang Weng (wjweng@seu.edu.cn) or Xiaofeng Tan (xiaofengtan@seu.edu.cn).
 
 ## 📣 News
+- **[2026/12]** Added [KIT-ML text-to-motion results](#kit-ml-text-to-motion-results) with confidence intervals.
 - **[2025/12]** The code has been released! 🚀
 - **[2025/11]** The paper has been publicly released.
 - **[2025/11]** 🎉 **ReAlign** has been accepted by **AAAI‘26**. To explore accepted papers from AAAI’26, please see  [AAAI Abstract](https://hongsong-wang.github.io/AAAI2026_Abstract/) and [Paper Portal](https://hongsong-wang.github.io/CV_Paper_Portal/).
@@ -173,6 +174,10 @@ CUDA_VISIBLE_DEVICES=0 python -m ReAlignModule.train_spm \
 Checkpoints will be saved in `./checkpoints/spm/` directory.
 
 ## Evaluation
+
+### KIT-ML Text-to-Motion Results
+
+![KIT-ML text-to-motion results with confidence intervals for ReAlign and baseline methods](./assets/KIT-Results-wCInt.png)
 
 ### Evaluate with ReAlign
 
